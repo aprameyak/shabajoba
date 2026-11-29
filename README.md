@@ -21,6 +21,8 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
+| Alcon | Optical & Vision Science Engineering Interns | Fort Worth, TX | Summer 2027 | <a href="https://jobright.ai/jobs/info/6a99d339551435518ebf1638?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
+| Burns & McDonnell | Electrical Engineering Intern (Spring Co-op) - Transmission & Distribution, Substation (Akron/Columbus) | Akron, OH | Spring 2027 | <a href="https://jobright.ai/jobs/info/6ab5392cb3db59402d0fb6f5?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
 | General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA | Summer 2027 | <a href="https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
 | Tesla | Internship, Electronic Design Engineer, Radio Frequency | Palo Alto, CA | Spring 2027 | <a href="https://jobright.ai/jobs/info/6b0b7a6a2baa9fb07ea4b583?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
 | Aerospace Corporation | Communication Architectures Modeling and Analysis Engineering Undergraduate Intern | El Segundo, CA | Summer 2027 | 🔒 | Nov 28 |
