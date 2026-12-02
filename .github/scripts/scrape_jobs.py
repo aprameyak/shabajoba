@@ -9,6 +9,7 @@ import datetime
 import subprocess
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from urllib.parse import urlparse
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -152,6 +153,67 @@ def normalize_url(url):
     url = url.strip().split('?')[0].lower()
     url = re.sub(r'[?&](utm_\w+|source|ref|gh_src)=[^&]*', '', url)
     return url.rstrip('/')
+
+
+AFFILIATE_APPLY_HOSTS = {
+    'jobright.ai',
+    'www.jobright.ai',
+    'simplify.jobs',
+    'www.simplify.jobs',
+    'zapply.jobs',
+    'www.zapply.jobs',
+    'dreamworkhq.com',
+    'www.dreamworkhq.com',
+    'intern-list.com',
+    'www.intern-list.com',
+}
+
+REDIRECT_APPLY_HOSTS = {
+    'go.vansh.nyc',
+}
+
+
+def apply_url_host(url):
+    try:
+        return urlparse(url).netloc.lower()
+    except Exception:
+        return ''
+
+
+def is_affiliate_apply_url(url):
+    host = apply_url_host(url)
+    if not host:
+        return False
+    if host in AFFILIATE_APPLY_HOSTS or host in REDIRECT_APPLY_HOSTS:
+        return True
+    return host.endswith('.jobright.ai')
+
+
+def unwrap_apply_url(url, timeout=15):
+    """Prefer company ATS links. Drop job boards that wrap apply behind their own site."""
+    if not url:
+        return ''
+    url = url.strip()
+    host = apply_url_host(url)
+    if not host:
+        return ''
+    if host in AFFILIATE_APPLY_HOSTS or host.endswith('.jobright.ai'):
+        return ''
+    if host not in REDIRECT_APPLY_HOSTS:
+        return url
+    try:
+        resp = requests.get(
+            url,
+            timeout=timeout,
+            allow_redirects=True,
+            headers={'User-Agent': 'Mozilla/5.0 (compatible; Shabajoba/1.0)'},
+        )
+        final = (resp.url or '').strip()
+    except Exception:
+        return ''
+    if not final or is_affiliate_apply_url(final):
+        return ''
+    return final
 
 
 COMPANY_ALIASES = {
@@ -1500,6 +1562,12 @@ def _scrape_simplify_feed(source, url, seen):
         terms = ' '.join(e.get('terms') or []).lower()
         if '2026' in terms and '2027' not in terms:
             continue
+        if active and apply_url:
+            apply_url = unwrap_apply_url(apply_url)
+        elif not active:
+            apply_url = ''
+        if active and not apply_url:
+            continue
         key = f"{source}:{e.get('id') or normalize_url(apply_url) or title}"
         if key in seen:
             continue
@@ -1508,7 +1576,7 @@ def _scrape_simplify_feed(source, url, seen):
             'company': company,
             'title': title,
             'location': location if location else 'Remote (US)',
-            'url': apply_url if active else '',
+            'url': apply_url,
             'terms': e.get('terms') or [],
             'degrees': e.get('degrees') or [],
             'sponsorship_raw': e.get('sponsorship') or '',
@@ -1529,8 +1597,8 @@ COMPETITOR_LIST_FEEDS = [
 ]
 
 COMPETITOR_URL_BLOCKLIST = re.compile(
-    r'zapply\.jobs|dreamworkhq\.com|simplify\.jobs|github\.com|linkedin\.com|'
-    r'shields\.io|utm_source=github',
+    r'zapply\.jobs|dreamworkhq\.com|simplify\.jobs|jobright\.ai|intern-list\.com|'
+    r'github\.com|linkedin\.com|shields\.io|utm_source=github',
     re.I,
 )
 
@@ -1564,6 +1632,9 @@ def scrape_competitor_lists(seen):
             for u in urls:
                 u = u.rstrip(').,]')
                 if COMPETITOR_URL_BLOCKLIST.search(u):
+                    continue
+                u = unwrap_apply_url(u)
+                if not u or is_affiliate_apply_url(u):
                     continue
                 apply_url = u
                 break
@@ -1641,6 +1712,10 @@ def scrape_jobright(seen):
                 continue
             location = parts[2].strip()
             if not is_us_or_canada(location):
+                continue
+            apply_url = unwrap_apply_url(apply_url)
+            if not apply_url:
+                # Jobright wraps apply behind jobright.ai — discovery only, no Apply link
                 continue
             norm = normalize_url(apply_url)
             key = f'{source}:{norm}'
@@ -1960,6 +2035,10 @@ def main():
                 f'{c["company"]} — {c["title"]} ({c["location"]!r})'
             )
             continue
+        apply_url = unwrap_apply_url(c.get('url') or '')
+        if (c.get('url') or '').strip() and not apply_url:
+            print(f'Skip (affiliate apply URL): {c["company"]} — {c["title"]}')
+            continue
         entry = {
             'company': c['company'],
             'role': role,
@@ -1967,7 +2046,7 @@ def main():
             'type': listing_type,
             'season': season,
             'education': education,
-            'url': c['url'],
+            'url': apply_url,
             'sponsorship': sponsorship,
             'citizenship': c.get('citizenship', 'Unknown'),
             'date_added': today,
