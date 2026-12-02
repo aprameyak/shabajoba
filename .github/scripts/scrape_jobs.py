@@ -1084,6 +1084,9 @@ def scrape_ashby(company, ashby_id, seen):
     return jobs
 
 
+_WORKDAY_RETRY_BUDGET = [240]
+
+
 def scrape_workday(company, tenant, site, board_num, seen):
     """Search Workday campus boards with EE/intern keywords and paginate."""
     jobs = []
@@ -1111,10 +1114,10 @@ def scrape_workday(company, tenant, site, board_num, seen):
             }
             try:
                 resp = requests.post(endpoint, json=payload, headers=headers, timeout=20)
-                for attempt in range(3):
-                    if resp.status_code != 429:
-                        break
-                    time.sleep(min(30, int(resp.headers.get('Retry-After', 5) or 5)) + attempt * 3)
+                if resp.status_code == 429 and _WORKDAY_RETRY_BUDGET[0] > 0:
+                    wait = min(10, int(resp.headers.get('Retry-After', 5) or 5))
+                    _WORKDAY_RETRY_BUDGET[0] -= wait
+                    time.sleep(wait)
                     resp = requests.post(endpoint, json=payload, headers=headers, timeout=20)
                 if resp.status_code in (404, 403):
                     return jobs  # board gone — skip remaining terms
