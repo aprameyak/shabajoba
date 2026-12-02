@@ -105,8 +105,8 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | Digital Design Engineer Intern, Interim Engineering Systems | Toronto, ON | Summer 2027 | <a href="https://careers.qualcomm.com/careers/job/446722005254" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | Rambus | Digital Design Intern | Johns Creek, GA | Summer 2027 | 🔒 | Nov 22 |
 | Rivian | Design Verification Co-op, Neural Engine | Palo Alto, CA | Co-op | <a href="https://careers.rivian.com/careers-home/jobs/33833?icims=1" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
-| ↳ | Engineering Co-op, AI/ML ASIC CAD | Palo Alto, CA | Co-op | <a href="https://us-careers-rivian.icims.com/jobs/34059/login" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
-| ↳ | ML AI Motor Controls Algorithm Intern | Champaign, IL | Summer 2027 | <a href="https://us-careers-rivian.icims.com/jobs/35896/login" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
+| ↳ | Engineering Co-op, AI/ML ASIC CAD | Palo Alto, CA | Co-op | <a href="https://us-careers-rivian.icims.com/jobs/34059/job" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
+| ↳ | ML AI Motor Controls Algorithm Intern | Champaign, IL | Summer 2027 | <a href="https://us-careers-rivian.icims.com/jobs/35896/job" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 22 |
 | Rivian and Volkswagen Group Technologies | Engineering Intern, Embedded Hardware, Vehicle Networking & Audio | Palo Alto, CA | Summer 2027 | 🔒 | Nov 22 |
 | RTX | Advanced Effector Guidance Systems Electrical Engineer Intern | Tucson, AZ | Summer 2027 | 🔒 | Nov 22 |
 | ↳ | FPGA Engineer Intern | McKinney, TX | Summer 2027 | 🔒 | Nov 22 |
