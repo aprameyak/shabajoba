@@ -7,14 +7,20 @@ greenhouse:
   slug: andurilindustries
 - name: Aquatic
   slug: aquaticcapitalmanagement
+- name: Arc
+  slug: arcboatcompany
 - name: Archer Aviation
   slug: archer56
 - name: Astera Labs
   slug: AsteraLabs
+- name: Astera Labs
+  slug: asteraearlycareer2027
 - name: Astranis Space Technologies
   slug: astranis
 - name: Captivation
   slug: captivation
+- name: Castelion
+  slug: castelioncorporation
 - name: CHAOS Industries
   slug: chaosindustries
 - name: DRW
@@ -27,6 +33,8 @@ greenhouse:
   slug: fiveringsllc
 - name: Flex Ltd
   slug: flex
+- name: Freeform
+  slug: freeformfuturecorp
 - name: Hometap
   slug: hometapjobs
 - name: Hyannis Port Research
@@ -49,18 +57,38 @@ greenhouse:
   slug: mercury
 - name: Mill
   slug: mill
+- name: Moment Energy
+  slug: momentenergy
 - name: Muon Space
   slug: muonspace
+- name: Neros Technologies
+  slug: nerostechnologies
+- name: Neuralink
+  slug: neuralink
 - name: Nuro
   slug: nuro
 - name: Optiver
   slug: optiverprivate
 - name: Pacific Fusion
   slug: pacificfusion
+- name: QuEra Computing
+  slug: queracomputinginc
+- name: RoboForce
+  slug: roboforce
 - name: Rocket Lab
   slug: rocketlab
+- name: Rugged Robotics
+  slug: ruggedrobotics
+- name: Samsung
+  slug: samsungsemiconductor
 - name: Samsung Research America
   slug: samsungresearchamericainternship
+- name: SharkNinja
+  slug: sharkninjaoperatingllc
+- name: SiTime
+  slug: sitimecorporation
+- name: Spaceium
+  slug: spaceium
 - name: SpaceX
   slug: spacex
 - name: Tenstorrent
@@ -82,27 +110,45 @@ greenhouse:
 - name: Waymo
   slug: waymo
 lever:
+- name: Atom Computing
+  slug: atomcomputing
 - name: CesiumAstro
   slug: CesiumAstro
+- name: Cirrus Logic
+  slug: cirrus
 - name: Exowatt
   slug: exowatt
 - name: Hermeus
   slug: hermeus
+- name: Laminar
+  slug: runlaminar
 - name: Last Energy
   slug: last-energy
 - name: Mainspring Energy
   slug: mainspringenergy
 - name: PingWind
   slug: pingwind
+- name: Pivotal Aero
+  slug: pivotal
 - name: Plus
   slug: plus-2
 - name: Quantinuum
   slug: quantinuum
   api_host: api.eu.lever.co
+- name: Reach Labs
+  slug: reachpower
 - name: Rigetti
   slug: rigetti
+- name: RosaicLabs
+  slug: rosaiclabs
 - name: Shield AI
   slug: shieldai
+- name: Thea Energy
+  slug: thea.energy
+- name: Toyota Research Institute
+  slug: tri
+- name: Upscale AI
+  slug: upscale-ai
 - name: Xcimer Energy
   slug: xcimer
 - name: Zoox
@@ -116,10 +162,14 @@ ashby:
   slug: atlas
 - name: Atomic Semi
   slug: fab2
+- name: Aurora Innovation
+  slug: aurora-operations-inc
 - name: Base Power Company
   slug: base-power
 - name: Bedrock Robotics
   slug: bedrock-robotics
+- name: Bridge Neurotech
+  slug: bridgeneurotech
 - name: Cerebras
   slug: cerebras
 - name: Charge Robotics
@@ -136,10 +186,16 @@ ashby:
   slug: formenergy
 - name: Heron Power
   slug: heron-power
+- name: Human Computer Lab
+  slug: human-computer-lab
 - name: Latent Defense
   slug: Latent Defense
+- name: Matic
+  slug: maticrobots
 - name: Maximor AI
   slug: maximor
+- name: Metalenz
+  slug: metalenz
 - name: Physical Intelligence
   slug: physicalintelligence
 - name: Radiant
@@ -148,8 +204,20 @@ ashby:
   slug: rain
 - name: REGENT Craft
   slug: regent
+- name: Reliable Robotics
+  slug: reliable-robotics
+- name: Rhoda AI
+  slug: rhoda-ai
 - name: Rivian and Volkswagen Group Technologies
   slug: rivianvw.tech
+- name: Shield AI
+  slug: shield
+- name: Skyband Systems
+  slug: skyband%20systems
+- name: Skydio
+  slug: skydio
+- name: Terranova
+  slug: terranova
 smartrecruiters:
 - name: AbbVie
   identifier: AbbVie
@@ -165,6 +233,8 @@ smartrecruiters:
   identifier: GDMSI
 - name: Honeywell
   identifier: Honeywell
+- name: Keenfinity
+  identifier: keenfinity
 - name: Raytheon Technologies
   identifier: RaytheonTechnologies
 - name: SanDisk
@@ -194,6 +264,10 @@ workday:
   tenant: aero
   site: External
   board_num: '5'
+- name: AeroVironment
+  tenant: avav
+  site: avav
+  board_num: '1'
 - name: Agilent Technologies
   tenant: agilent
   site: Agilent_Careers
@@ -206,6 +280,10 @@ workday:
   tenant: altera
   site: altera
   board_num: '1'
+- name: Ambarella
+  tenant: ambarella
+  site: ambarella
+  board_num: '108'
 - name: Analog Devices
   tenant: analogdevices
   site: External
@@ -218,6 +296,14 @@ workday:
   tenant: aptiv
   site: aptiv_careers
   board_num: '5'
+- name: Argonne National Laboratory
+  tenant: argonne
+  site: Argonne_Careers
+  board_num: '1'
+- name: Arlo Technologies
+  tenant: arlo
+  site: External_Careers
+  board_num: '12'
 - name: ASML
   tenant: asml
   site: asmlext1
@@ -230,9 +316,17 @@ workday:
   tenant: axiomspace
   site: External_Career_Site
   board_num: '5'
+- name: Badger Meter
+  tenant: badgermeter
+  site: US_CareerSite
+  board_num: '5'
 - name: Baker Hughes
   tenant: bakerhughes
   site: BakerHughes
+  board_num: '5'
+- name: Bio-Techne
+  tenant: biotechne
+  site: Biotechne
   board_num: '5'
 - name: Blue Origin
   tenant: blueorigin
@@ -242,6 +336,18 @@ workday:
   tenant: boeing
   site: EXTERNAL_CAREERS
   board_num: '1'
+- name: Booz Allen
+  tenant: bah
+  site: bah_jobs
+  board_num: '1'
+- name: BorgWarner
+  tenant: borgwarner
+  site: BorgWarner_Careers
+  board_num: '5'
+- name: Bose
+  tenant: boseallaboutme
+  site: Bose_Careers
+  board_num: '503'
 - name: CACI
   tenant: caci
   site: external
@@ -250,6 +356,22 @@ workday:
   tenant: cadence
   site: External_Careers
   board_num: '1'
+- name: Cadence Design Systems
+  tenant: cadence
+  site: Univ_Careers
+  board_num: '1'
+- name: Cadence Design Systems
+  tenant: cadence
+  site: University_Talent
+  board_num: '1'
+- name: Cadence Design Systems
+  tenant: cadence
+  site: University_Talent_Intern
+  board_num: '1'
+- name: Carrier Global
+  tenant: carrier
+  site: jobs
+  board_num: '5'
 - name: Ciena
   tenant: ciena
   site: Careers
@@ -266,22 +388,46 @@ workday:
   tenant: dell
   site: External
   board_num: '1'
+- name: Delta Faucet
+  tenant: masco
+  site: deltafaucet
+  board_num: '1'
+- name: Draper
+  tenant: draper
+  site: Draper_Careers
+  board_num: '5'
 - name: Enphase Energy
   tenant: enphaseenergy
   site: enphase
+  board_num: '1'
+- name: Entrust
+  tenant: entrust
+  site: entrustcareers
   board_num: '1'
 - name: Excellus BCBS
   tenant: lthc
   site: excellusbcbscareers
   board_num: '1'
+- name: Fermilab
+  tenant: fermilab
+  site: FermilabCareers
+  board_num: '5'
 - name: Flex
   tenant: flextronics
   site: Careers
+  board_num: '1'
+- name: FormFactor
+  tenant: formfactor
+  site: FFI-Careers
   board_num: '1'
 - name: GE Aerospace
   tenant: geaerospace
   site: GE_ExternalSite
   board_num: '5'
+- name: GE Appliances
+  tenant: haier
+  site: ge_appliances
+  board_num: '3'
 - name: GE HealthCare
   tenant: gehc
   site: gehc_externalsite
@@ -338,6 +484,10 @@ workday:
   tenant: intelcomgroup
   site: Intelcom
   board_num: '3'
+- name: Interdigital
+  tenant: interdigital
+  site: InterDigital_Intern
+  board_num: '5'
 - name: iRhythm Technologies
   tenant: irhythmtech
   site: irhythm
@@ -350,17 +500,41 @@ workday:
   tenant: kla
   site: Search
   board_num: '1'
+- name: KLA
+  tenant: kla
+  site: UR
+  board_num: '1'
+- name: KLA
+  tenant: kla
+  site: AnnArbor
+  board_num: '1'
+- name: Lattice Semiconductor
+  tenant: latticesemi
+  site: latticesemiconductorscareers
+  board_num: '5'
 - name: Leidos
   tenant: leidos
   site: External
   board_num: '5'
+- name: Littelfuse
+  tenant: littelfuse
+  site: Littelfuse-University-Relations
+  board_num: '1'
 - name: Magna
   tenant: magna
   site: magna
   board_num: '3'
+- name: Marvell
+  tenant: marvell
+  site: MarvellCareers2
+  board_num: '1'
 - name: Marvell Technology
   tenant: marvell
   site: marvellcareers
+  board_num: '1'
+- name: Masco
+  tenant: masco
+  site: Masco
   board_num: '1'
 - name: Medtronic
   tenant: medtronic
@@ -390,10 +564,18 @@ workday:
   tenant: motorolasolutions
   site: Careers
   board_num: '5'
+- name: NASA Jet Propulsion Laboratory
+  tenant: citjpl
+  site: Jobs
+  board_num: '5'
 - name: Neogen
   tenant: neogen
   site: neogencareers
   board_num: '5'
+- name: Nidec
+  tenant: nidec
+  site: nidec
+  board_num: '1'
 - name: Nightwing
   tenant: nwis
   site: NW
@@ -414,6 +596,14 @@ workday:
   tenant: nxp
   site: careers
   board_num: '3'
+- name: Oregon State University
+  tenant: oregonstate
+  site: OSU_Careers_Site
+  board_num: '501'
+- name: Pennsylvania State University
+  tenant: psu
+  site: PSU_Staff
+  board_num: '1'
 - name: Philips
   tenant: philips
   site: jobs-and-careers
@@ -422,9 +612,17 @@ workday:
   tenant: pimco
   site: pimco-careers
   board_num: '1'
+- name: Regal Rexnord
+  tenant: regalrexnord
+  site: careers
+  board_num: '1'
 - name: Rockwell Automation
   tenant: rockwellautomation
   site: external_rockwell_automation
+  board_num: '1'
+- name: Rockwell Automation
+  tenant: rockwellautomation
+  site: External-Rockwell-Automation-Early-Careers
   board_num: '1'
 - name: RTX
   tenant: globalhr
@@ -441,6 +639,10 @@ workday:
 - name: Semtech
   tenant: semtech
   site: SemtechCareers
+  board_num: '1'
+- name: Sierra Space
+  tenant: sierraspace
+  site: Sierra_Space_External_Career_Site
   board_num: '1'
 - name: Sonos
   tenant: sonos
@@ -478,13 +680,33 @@ workday:
   tenant: thermofisher
   site: ThermoFisherCareers
   board_num: '5'
+- name: Trimble
+  tenant: trimble
+  site: TrimbleCareers
+  board_num: '1'
+- name: Trinzic
+  tenant: trinzic
+  site: Trinzic_Careers
+  board_num: '115'
+- name: TTM Technologies
+  tenant: ttmtech
+  site: jobs
+  board_num: '5'
 - name: Viavi Solutions
   tenant: viavisolutions
   site: careers
   board_num: '1'
+- name: Vishay Intertechnology
+  tenant: vishay
+  site: VishayCareers
+  board_num: '3'
 - name: Xcel Energy
   tenant: xcelenergy
   site: External
+  board_num: '1'
+- name: Zurn Elkay Water Solutions
+  tenant: elkay
+  site: Elkay_External
   board_num: '1'
 icims:
 - name: AMD
@@ -560,6 +782,9 @@ icims:
   - FPGA
   - ASIC
 oracle:
+- name: ADT
+  host: fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
 - name: Berkshire Hathaway Energy
   host: fa-essf-saasfaprod1.fa.ocs.oraclecloud.com
   site: CX_1
@@ -575,14 +800,26 @@ oracle:
 - name: Honeywell
   host: ibqbjb.fa.ocs.oraclecloud.com
   site: Honeywell
+- name: Honeywell Aerospace
+  host: icfcjb.fa.ocs.oraclecloud.com
+  site: Aerospace
 - name: Howmet Aerospace
   host: fa-exty-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+- name: Legrand
+  host: iadugs.fa.ocs.oraclecloud.com
+  site: CX_1001
+- name: Mayo Clinic
+  host: fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com
   site: CX_1
 - name: Nokia
   host: fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com
   site: CX_1
 - name: onsemi
   host: hctz.fa.us2.oraclecloud.com
+  site: CX_1001
+- name: Ralliant
+  host: ibwujb.fa.ocs.oraclecloud.com
   site: CX_1001
 - name: Texas Instruments
   host: edbz.fa.us2.oraclecloud.com
