@@ -189,8 +189,21 @@ def is_affiliate_apply_url(url):
     return host.endswith('.jobright.ai')
 
 
+def sanitize_apply_url(url):
+    if not url:
+        return ''
+    url = url.strip()
+    if is_affiliate_apply_url(url):
+        return ''
+    parsed = urlparse(url)
+    path = parsed.path or ''
+    if path.rstrip('/').endswith('/login'):
+        path = re.sub(r'/login/?$', '/job', path)
+        url = parsed._replace(path=path, query='', fragment='').geturl()
+    return url
+
+
 def unwrap_apply_url(url, timeout=15):
-    """Prefer company ATS links. Drop job boards that wrap apply behind their own site."""
     if not url:
         return ''
     url = url.strip()
@@ -200,7 +213,7 @@ def unwrap_apply_url(url, timeout=15):
     if host in AFFILIATE_APPLY_HOSTS or host.endswith('.jobright.ai'):
         return ''
     if host not in REDIRECT_APPLY_HOSTS:
-        return url
+        return sanitize_apply_url(url)
     try:
         resp = requests.get(
             url,
@@ -211,9 +224,7 @@ def unwrap_apply_url(url, timeout=15):
         final = (resp.url or '').strip()
     except Exception:
         return ''
-    if not final or is_affiliate_apply_url(final):
-        return ''
-    return final
+    return sanitize_apply_url(final)
 
 
 COMPANY_ALIASES = {
@@ -1670,69 +1681,6 @@ def scrape_competitor_lists(seen):
     return jobs
 
 
-JOBRIGHT_FEEDS = [
-    (
-        'jobright',
-        'https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md',
-    ),
-]
-
-
-def scrape_jobright(seen):
-    """Jobright.ai daily engineering-internship tables (2027 roles only)."""
-    jobs = []
-    for source, feed_url in JOBRIGHT_FEEDS:
-        try:
-            resp = requests.get(feed_url, timeout=60)
-            resp.raise_for_status()
-            text = resp.text
-        except Exception as e:
-            print(f'{source} error: {e}')
-            continue
-        company = ''
-        found = 0
-        for line in text.splitlines():
-            if not line.startswith('|'):
-                continue
-            parts = [p.strip() for p in line.strip('|').split('|')]
-            if len(parts) < 3:
-                continue
-            m = re.search(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', parts[1])
-            if not m:
-                continue
-            title, apply_url = m.group(1).strip(), m.group(2).strip()
-            cm = re.search(r'\[([^\]]+)\]', parts[0])
-            if cm:
-                company = cm.group(1).strip()
-            elif '↳' not in parts[0]:
-                company = re.sub(r'\*\*', '', parts[0]).strip()
-            if not company or '2027' not in title and '2027' not in line:
-                continue
-            if not is_internship(title) or not is_ee_title(title):
-                continue
-            location = parts[2].strip()
-            if not is_us_or_canada(location):
-                continue
-            apply_url = unwrap_apply_url(apply_url)
-            if not apply_url:
-                # Jobright wraps apply behind jobright.ai — discovery only, no Apply link
-                continue
-            norm = normalize_url(apply_url)
-            key = f'{source}:{norm}'
-            if key in seen:
-                continue
-            jobs.append({
-                'key': key,
-                'company': company,
-                'title': title,
-                'location': location,
-                'url': apply_url,
-            })
-            found += 1
-        print(f'{source}: {found} EE candidates')
-    return jobs
-
-
 def scrape_usajobs(seen):
     jobs = []
     api_key = os.environ.get('USAJOBS_API_KEY', '')
@@ -1904,9 +1852,6 @@ def main():
     print('=== Competitor EE lists ===')
     competitor_found = scrape_competitor_lists(seen)
     candidates.extend(competitor_found)
-
-    print('=== Jobright EE ===')
-    candidates.extend(scrape_jobright(seen))
 
     print(f'\nTotal candidates: {len(candidates)}')
 
