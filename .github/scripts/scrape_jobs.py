@@ -547,6 +547,37 @@ def is_ee_title(title):
     return any(kw in t for kw in EE_TITLE_KEYWORDS)
 
 
+HARDWARE_CATEGORY_REJECT = re.compile(
+    r'thermal|mechanical|packag|manufactur|technician|specialist|supply|facilit|'
+    r'sales|marketing|finance|legal|logistic|\bhr\b|recruit|data scientist|'
+    r'machine learning|\bml\b|cloud|\bai\b|research scientist|quant|'
+    r'product manager|program manager|\bqa\b|mba|process engineer|structur|civil|'
+    r'chemical|electrochem|propulsion|aerodynam|software|\bswe\b|firmware|'
+    r'full[- ]?stack|backend|frontend|devops|robotic|systems engineer|'
+    r'systems engineering|system architecture|system technology|lab operations|'
+    r'telematics|access control',
+    re.I,
+)
+
+GENERIC_TITLE_WORDS = re.compile(
+    r'\b(intern(?:ship)?s?|co-?ops?|engineer(?:ing)?|undergrad(?:uate)?|graduate|'
+    r'summer|spring|fall|winter|20\d\d|multiple|teams?|bs|ms|phd|student|year|'
+    r'round|and|or|the|of|for|program)\b|[^a-z]+',
+    re.I,
+)
+
+
+def is_ee_hardware_category_title(title):
+    if is_ee_title(title):
+        return True
+    t = title.lower()
+    if any(kw in t for kw in EXCLUDE_TITLE_KEYWORDS):
+        return False
+    if HARDWARE_CATEGORY_REJECT.search(title):
+        return False
+    return bool(GENERIC_TITLE_WORDS.sub('', title).strip())
+
+
 def is_internship(title):
     t = title.lower()
     if any(kw in t for kw in INTERNSHIP_KEYWORDS):
@@ -1080,6 +1111,11 @@ def scrape_workday(company, tenant, site, board_num, seen):
             }
             try:
                 resp = requests.post(endpoint, json=payload, headers=headers, timeout=20)
+                for attempt in range(3):
+                    if resp.status_code != 429:
+                        break
+                    time.sleep(min(30, int(resp.headers.get('Retry-After', 5) or 5)) + attempt * 3)
+                    resp = requests.post(endpoint, json=payload, headers=headers, timeout=20)
                 if resp.status_code in (404, 403):
                     return jobs  # board gone — skip remaining terms
                 if resp.status_code != 200:
@@ -1450,9 +1486,11 @@ def _scrape_simplify_feed(source, url, seen):
         active = e.get('active', True)
         if not company or not title:
             continue
-        if cat not in ('Hardware', 'Hardware Engineering') and not is_ee_title(title):
+        hardware_category = cat in ('Hardware', 'Hardware Engineering')
+        if not hardware_category and not is_ee_title(title):
             continue
-        if not is_internship(title) or not is_ee_title(title):
+        title_ok = is_ee_hardware_category_title(title) if hardware_category else is_ee_title(title)
+        if not is_internship(title) or not title_ok:
             continue
         if location and not is_us_or_canada(location):
             continue
