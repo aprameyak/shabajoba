@@ -155,9 +155,7 @@ def normalize_url(url):
     return url.rstrip('/')
 
 
-AFFILIATE_APPLY_HOSTS = {
-    'jobright.ai',
-    'www.jobright.ai',
+BLOCKED_APPLY_HOSTS = {
     'simplify.jobs',
     'www.simplify.jobs',
     'zapply.jobs',
@@ -180,20 +178,27 @@ def apply_url_host(url):
         return ''
 
 
+def is_jobright_url(url):
+    host = apply_url_host(url)
+    return host in ('jobright.ai', 'www.jobright.ai') or host.endswith('.jobright.ai')
+
+
 def is_affiliate_apply_url(url):
     host = apply_url_host(url)
     if not host:
         return False
-    if host in AFFILIATE_APPLY_HOSTS or host in REDIRECT_APPLY_HOSTS:
+    if host in BLOCKED_APPLY_HOSTS or host in REDIRECT_APPLY_HOSTS:
         return True
-    return host.endswith('.jobright.ai')
+    return is_jobright_url(url)
 
 
-def sanitize_apply_url(url):
+def sanitize_apply_url(url, allow_jobright=False):
     if not url:
         return ''
     url = url.strip()
-    if is_affiliate_apply_url(url):
+    if is_jobright_url(url):
+        return url if allow_jobright else ''
+    if apply_url_host(url) in BLOCKED_APPLY_HOSTS:
         return ''
     parsed = urlparse(url)
     path = parsed.path or ''
@@ -203,17 +208,19 @@ def sanitize_apply_url(url):
     return url
 
 
-def unwrap_apply_url(url, timeout=15):
+def unwrap_apply_url(url, timeout=15, allow_jobright=False):
     if not url:
         return ''
     url = url.strip()
     host = apply_url_host(url)
     if not host:
         return ''
-    if host in AFFILIATE_APPLY_HOSTS or host.endswith('.jobright.ai'):
+    if is_jobright_url(url):
+        return url if allow_jobright else ''
+    if host in BLOCKED_APPLY_HOSTS:
         return ''
     if host not in REDIRECT_APPLY_HOSTS:
-        return sanitize_apply_url(url)
+        return sanitize_apply_url(url, allow_jobright=allow_jobright)
     try:
         resp = requests.get(
             url,
@@ -224,7 +231,7 @@ def unwrap_apply_url(url, timeout=15):
         final = (resp.url or '').strip()
     except Exception:
         return ''
-    return sanitize_apply_url(final)
+    return sanitize_apply_url(final, allow_jobright=allow_jobright)
 
 
 COMPANY_ALIASES = {
@@ -1681,6 +1688,68 @@ def scrape_competitor_lists(seen):
     return jobs
 
 
+JOBRIGHT_FEEDS = [
+    (
+        'jobright',
+        'https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md',
+    ),
+]
+
+
+def scrape_jobright(seen):
+    """Jobright EE/hardware rows — keep jobright.ai Apply when no company ATS URL exists."""
+    jobs = []
+    for source, feed_url in JOBRIGHT_FEEDS:
+        try:
+            resp = requests.get(feed_url, timeout=60)
+            resp.raise_for_status()
+            text = resp.text
+        except Exception as e:
+            print(f'{source} error: {e}')
+            continue
+        company = ''
+        found = 0
+        for line in text.splitlines():
+            if not line.startswith('|'):
+                continue
+            parts = [p.strip() for p in line.strip('|').split('|')]
+            if len(parts) < 3:
+                continue
+            m = re.search(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', parts[1])
+            if not m:
+                continue
+            title, apply_url = m.group(1).strip(), m.group(2).strip()
+            cm = re.search(r'\[([^\]]+)\]', parts[0])
+            if cm:
+                company = cm.group(1).strip()
+            elif '↳' not in parts[0]:
+                company = re.sub(r'\*\*', '', parts[0]).strip()
+            if not company or '2027' not in title and '2027' not in line:
+                continue
+            if not is_internship(title) or not is_ee_title(title):
+                continue
+            location = parts[2].strip()
+            if not is_us_or_canada(location):
+                continue
+            apply_url = unwrap_apply_url(apply_url, allow_jobright=True)
+            if not apply_url:
+                continue
+            norm = normalize_url(apply_url)
+            key = f'{source}:{norm}'
+            if key in seen:
+                continue
+            jobs.append({
+                'key': key,
+                'company': company,
+                'title': title,
+                'location': location,
+                'url': apply_url,
+            })
+            found += 1
+        print(f'{source}: {found} EE candidates')
+    return jobs
+
+
 def scrape_usajobs(seen):
     jobs = []
     api_key = os.environ.get('USAJOBS_API_KEY', '')
@@ -1853,6 +1922,9 @@ def main():
     competitor_found = scrape_competitor_lists(seen)
     candidates.extend(competitor_found)
 
+    print('=== Jobright EE ===')
+    candidates.extend(scrape_jobright(seen))
+
     print(f'\nTotal candidates: {len(candidates)}')
 
     in_scope = [c for c in candidates if candidate_passes_scope(c)]
@@ -1980,9 +2052,10 @@ def main():
                 f'{c["company"]} — {c["title"]} ({c["location"]!r})'
             )
             continue
-        apply_url = unwrap_apply_url(c.get('url') or '')
-        if (c.get('url') or '').strip() and not apply_url:
-            print(f'Skip (affiliate apply URL): {c["company"]} — {c["title"]}')
+        raw_url = (c.get('url') or '').strip()
+        apply_url = unwrap_apply_url(raw_url, allow_jobright=True)
+        if raw_url and not apply_url:
+            print(f'Skip (blocked apply URL): {c["company"]} — {c["title"]}')
             continue
         entry = {
             'company': c['company'],
