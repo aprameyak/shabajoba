@@ -1,6 +1,6 @@
 # 2027 EE Internships & Co-ops — US & Canada
 
-A list of electrical and computer engineering internships and co-ops for 2027 in the US and Canada, refreshed hourly from company job boards.
+A list of electrical and computer engineering internships and co-ops for 2027 in the US and Canada, refreshed every 2 hours from company job boards.
 
 ---
 
@@ -1656,7 +1656,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 ## FAQ
 
 **Where do listings come from?**  
-Direct company ATS boards (Greenhouse, Lever, Ashby, Workday, Oracle, iCIMS, and others), USAJOBS, hardware feeds, and community submissions — refreshed hourly.
+Direct company ATS boards (Greenhouse, Lever, Ashby, Workday, Oracle, iCIMS, and others), USAJOBS, hardware feeds, and community submissions — refreshed every 2 hours.
 
 **How do I know a role is still open?**  
 Open roles have an Apply link. Closed roles show 🔒. Links are checked regularly.
