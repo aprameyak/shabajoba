@@ -776,9 +776,9 @@ def classify_season(title):
 
 
 def listing_exists(listings, url, company, role):
-    norm = normalize_url(url)
+    norm = normalize_url(url) if url else ''
     for existing in listings:
-        if existing.get('url') and normalize_url(existing['url']) == norm:
+        if norm and existing.get('url') and normalize_url(existing['url']) == norm:
             return True
         if (existing['company'].lower() == company.lower()
                 and existing['role'].lower() == role.lower()):
@@ -788,8 +788,28 @@ def listing_exists(listings, url, company, role):
 
 def add_listing(listings, entry):
     entry['company'] = COMPANY_ALIASES.get(entry['company'], entry['company'])
-    if listing_exists(listings, entry['url'], entry['company'], entry['role']):
-        return False
+    new_url = (entry.get('url') or '').strip()
+    for existing in listings:
+        same_role = (
+            existing['company'].lower() == entry['company'].lower()
+            and existing['role'].lower() == entry['role'].lower()
+        )
+        if same_role:
+            old_url = (existing.get('url') or '').strip()
+            if (
+                new_url
+                and not is_jobright_url(new_url)
+                and is_jobright_url(old_url)
+            ):
+                existing['url'] = new_url
+                return True
+            return False
+        if (
+            new_url
+            and existing.get('url')
+            and normalize_url(existing['url']) == normalize_url(new_url)
+        ):
+            return False
     listings.append(entry)
     return True
 
