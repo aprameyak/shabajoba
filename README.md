@@ -335,8 +335,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | Component Electrical Test Engineer Intern | El Segundo, CA | Summer 2027 | 🔒 | Nov 10 |
 | Schweitzer Engineering Laboratories | Hardware Engineer Intern | Pullman, WA | Summer 2027 | 🔒 | Nov 10 |
 | Altera | FPGA Design Verification Intern | Toronto, ON | Summer 2027 | 🔒 | Nov 9 |
-| CesiumAstro 🇺🇸 | Electrical Engineering Internship, Hardware | Melbourne, FL | Summer 2027 | <a href="https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 9 |
-| ↳ | Electrical Engineering Intern - Hardware | Melbourne, FL | Summer 2027 | <a href="https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435/apply" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 9 |
+| CesiumAstro 🇺🇸 | Electrical Engineering Intern - Hardware | Melbourne, FL | Summer 2027 | <a href="https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 9 |
 | ↳ | Electrical Engineering Intern, FPGA | Remote (US) | Summer 2027 | <a href="https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 9 |
 | HPE | Electrical Hardware Engineer Intern | Sunnyvale, CA | Summer 2027 | 🔒 | Nov 9 |
 | KLA | NPI Engineering Intern | Milpitas, CA | Summer 2027 | 🔒 | Nov 9 |
