@@ -17,12 +17,18 @@ greenhouse:
   slug: asteraearlycareer2027
 - name: Astranis Space Technologies
   slug: astranis
+- name: Atoms
+  slug: atoms
+- name: Cambridge Consultants
+  slug: cambridgeconsultantslimited
 - name: Captivation
   slug: captivation
 - name: Castelion
   slug: castelioncorporation
 - name: CHAOS Industries
   slug: chaosindustries
+- name: Deeplocal
+  slug: deeplocal
 - name: DRW
   slug: drweng
 - name: Figure AI
@@ -37,6 +43,10 @@ greenhouse:
   slug: freeformfuturecorp
 - name: Hometap
   slug: hometapjobs
+- name: HP IQ
+  slug: hpiq
+- name: Inversion Space
+  slug: inversionspace
 - name: Hyannis Port Research
   slug: hyannisportresearch
 - name: IMC Trading
@@ -59,6 +69,8 @@ greenhouse:
   slug: mill
 - name: Moment Energy
   slug: momentenergy
+- name: Morph Labs
+  slug: morph
 - name: Muon Space
   slug: muonspace
 - name: Neros Technologies
@@ -83,10 +95,14 @@ greenhouse:
   slug: samsungsemiconductor
 - name: Samsung Research America
   slug: samsungresearchamericainternship
+- name: Scout Space
+  slug: scoutspace
 - name: SharkNinja
   slug: sharkninjaoperatingllc
 - name: SiTime
   slug: sitimecorporation
+- name: SK hynix
+  slug: skhynixmemorysolutionsamericainc
 - name: Spaceium
   slug: spaceium
 - name: SpaceX
@@ -116,6 +132,8 @@ lever:
   slug: CesiumAstro
 - name: Cirrus Logic
   slug: cirrus
+- name: Diamond Foundry
+  slug: diamondfoundry
 - name: Exowatt
   slug: exowatt
 - name: Hermeus
@@ -126,6 +144,8 @@ lever:
   slug: last-energy
 - name: Mainspring Energy
   slug: mainspringenergy
+- name: Multiply Labs
+  slug: multiplylabs
 - name: PingWind
   slug: pingwind
 - name: Pivotal Aero
@@ -143,6 +163,8 @@ lever:
   slug: rosaiclabs
 - name: Shield AI
   slug: shieldai
+- name: Simbe Robotics
+  slug: SimbeRobotics
 - name: Thea Energy
   slug: thea.energy
 - name: Toyota Research Institute
@@ -158,6 +180,10 @@ ashby:
   slug: airspeed
 - name: Antares
   slug: antares
+- name: Apex
+  slug: apex-technology-inc
+- name: Applied Intuition
+  slug: applied
 - name: ATLAS Space Operations
   slug: atlas
 - name: Atomic Semi
@@ -178,12 +204,16 @@ ashby:
   slug: crusoe
 - name: d-Matrix
   slug: d-Matrix
+- name: Eight Sleep
+  slug: eightsleep
 - name: Etched
   slug: etched
 - name: Flow Engineering
   slug: flowengineering
 - name: Form Energy
   slug: formenergy
+- name: Gecko Robotics
+  slug: gecko-robotics
 - name: Heron Power
   slug: heron-power
 - name: Human Computer Lab
@@ -196,12 +226,16 @@ ashby:
   slug: maximor
 - name: Metalenz
   slug: metalenz
+- name: Odys Aviation
+  slug: odys-aviation
 - name: Physical Intelligence
   slug: physicalintelligence
 - name: Radiant
   slug: radiant-industries
 - name: Rain Neuromorphics
   slug: rain
+- name: Reflect Orbital
+  slug: reflect-orbital
 - name: REGENT Craft
   slug: regent
 - name: Reliable Robotics
@@ -210,6 +244,8 @@ ashby:
   slug: rhoda-ai
 - name: Rivian and Volkswagen Group Technologies
   slug: rivianvw.tech
+- name: Saronic
+  slug: saronic
 - name: Shield AI
   slug: shield
 - name: Skyband Systems
@@ -233,10 +269,14 @@ smartrecruiters:
   identifier: GDMSI
 - name: Honeywell
   identifier: Honeywell
+- name: Intuitive Surgical
+  identifier: Intuitive
 - name: Keenfinity
   identifier: keenfinity
 - name: Raytheon Technologies
   identifier: RaytheonTechnologies
+- name: Renesas Electronics
+  identifier: RenesasElectronics
 - name: SanDisk
   identifier: Sandisk
 - name: Solidigm
