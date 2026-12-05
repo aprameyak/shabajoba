@@ -21,29 +21,29 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
-| Aerospace Corporation | Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | Summer 2027 | <a href="https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| Aerospace Corporation | Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | Summer 2027 | 🔒 | Dec 4 |
 | AeroVironment | Electrical Engineering Intern | Petaluma, CA | Summer 2027 | 🔒 | Dec 4 |
 | ↳ | Electrical Engineer Intern | Pottstown, PA | Summer 2027 | 🔒 | Dec 4 |
 | ↳ | Electrical Engineering Intern - Space Technologies | Albuquerque, NM | Summer 2027 | 🔒 | Dec 4 |
-| ↳ | Test Engineering Intern - Space Technologies | Albuquerque, NM | Summer 2027 | <a href="https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Test-Engineering-Intern---Space-Technologies_9253" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| ↳ | Test Engineering Intern - Space Technologies | Albuquerque, NM | Summer 2027 | 🔒 | Dec 4 |
 | Amrize | Electrical Engineer Intern Job Details | Florence, CO | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b06303671c8f4e3660ec344?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA | Summer 2027 | 🔒 | Dec 4 |
 | ↳ | Analog Design Engineer Intern | Beaverton, OR | Summer 2027 | 🔒 | Dec 4 |
-| ASML | Electronics Development Intern | Remote (US) | Summer 2027 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
-| ↳ | Field Applications Engineer Intern | Remote (US) | Summer 2027 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Chandler-AZ-USA/Internship---Field-Applications-Engineer_J-00358901" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
-| Bio-Techne | Hardware Engineering Intern | San Jose, CA | Summer 2027 | <a href="https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/San-Jose-CA/Hardware-Engineering-Intern_JR101533" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| ASML | Electronics Development Intern | Remote (US) | Summer 2027 | 🔒 | Dec 4 |
+| ↳ | Field Applications Engineer Intern | Remote (US) | Summer 2027 | 🔒 | Dec 4 |
+| Bio-Techne | Hardware Engineering Intern | San Jose, CA | Summer 2027 | 🔒 | Dec 4 |
 | Bosch | Digital Design Intern - AI + Automation | Remote (US) | Summer 2027 | <a href="https://jobs.smartrecruiters.com/BoschGroup/744000164349935" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | CHIRP Robotics | Hardware Intern - Electrical - Embedded Systems | Torrance, CA | Summer 2027 | <a href="https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | DLR Group | Acoustic Design Intern | Cleveland, OH | Summer 2027 | <a href="https://jobright.ai/jobs/info/6ad143c218608b6f36f82d92?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
-| FormFactor | Electrical Design Automation Intern – AI & EDA Automation | Livermore, CA | Summer 2027 | <a href="https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Electrical-Design-Automation-Intern---AI---EDA-Automation_JR101304" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| FormFactor | Electrical Design Automation Intern – AI & EDA Automation | Livermore, CA | Summer 2027 | 🔒 | Dec 4 |
 | General Dynamics Mission Systems | Electrical Engineer Internship | Fort Wayne, IN | Summer 2027 | <a href="https://careers-gdms.icims.com/jobs/81834/electrical-engineer-internship-%28summer-2027%29/job" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Georgia Pacific | Georgia-Pacific Electrical Engineering Internship | Brewton, AL | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b131cba27e95e21ac717050?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Howmet Aerospace | Launch Engineering Intern | Del Rio, TX | Summer 2027 | <a href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120894" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | ↳ | Product Engineer Co-Op | LaPorte, IN | Co-op | <a href="https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
-| Leidos | Signal Processing Intern | Arlington, VA | Summer 2027 | <a href="https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Signal-Processing-Intern_R-00197554" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| Leidos | Signal Processing Intern | Arlington, VA | Summer 2027 | 🔒 | Dec 4 |
 | Marvell Technology | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | 🔒 | Dec 4 |
 | Moog | Electrical Engineer Intern - FPGA Design | East Aurora, NY | Summer 2027 | 🔒 | Dec 4 |
-| Northrop Grumman | Test Engineering Intern - Promontory UT | Corinne, UT | Summer 2027 | <a href="https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
+| Northrop Grumman | Test Engineering Intern - Promontory UT | Corinne, UT | Summer 2027 | 🔒 | Dec 4 |
 | Qube Research and Technologies | FPGA Engineering Intern | New York, NY | Summer 2027 | <a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777855002" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Rivian | Engineering Intern - ASIC DFT (Spring Co-Op) | Palo Alto, CA | Spring 2027 | <a href="https://jobright.ai/jobs/info/6abd3f7d0e027c0f3b39451e?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | Roche | Systems & Hardware Development Intern | Tucson, AZ | Summer 2027 | 🔒 | Dec 4 |
