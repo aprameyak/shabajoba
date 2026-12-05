@@ -21,6 +21,13 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
+| Ambiq | Verification Engineer Intern | Austin, TX | Summer 2027 | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| ASML | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Summer 2027 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| CHIRP Robotics | Hardware Intern – Electrical / Embedded Systems | Remote (US) | Summer 2027 | <a href="https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| HP IQ | Electrical Engineering Intern, Hardware | San Francisco, CA | Summer 2027 | <a href="https://jobright.ai/jobs/info/6ae01c815dc7953215a455d3?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| Littelfuse | Engineering Intern - Industrial Fuses | Champaign, IL | Summer 2027 | <a href="https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| OCLC | Test Engineer Intern | Dublin, OH | Summer 2027 | <a href="https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
+| Tesla | Internship, Power Electronics Engineer, Drive Inverter | Palo Alto, CA | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b1362fdde6c72603b512042?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 5 |
 | Aerospace Corporation | Power and Analog Circuit Engineering Undergrad Intern | El Segundo, CA | Summer 2027 | 🔒 | Dec 4 |
 | AeroVironment | Electrical Engineering Intern | Petaluma, CA | Summer 2027 | 🔒 | Dec 4 |
 | ↳ | Electrical Engineer Intern | Pottstown, PA | Summer 2027 | 🔒 | Dec 4 |
