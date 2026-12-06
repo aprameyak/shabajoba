@@ -21334,5 +21334,65 @@
     "sponsorship": "Unknown",
     "citizenship": "Unknown",
     "date_added": "2026-12-05"
+  },
+  {
+    "company": "Sargent & Lundy",
+    "role": "Instrumentation & Controls Engineer Intern - Energy & Industrial Group",
+    "location": "Englewood, CO",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://jobright.ai/jobs/info/6aa1b3f23272060a8e3f19d9?utm_campaign=1048&utm_source=git",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-06"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Internships: Computer Architecture",
+    "location": "Santa Clara, CA",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://jobright.ai/jobs/info/6b073a622c2b1d2eebe13576?utm_campaign=1048&utm_source=git",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-06"
+  },
+  {
+    "company": "BBA Consultants",
+    "role": "Electrical Coop/internship",
+    "location": "Vancouver, BC",
+    "type": "offcycle",
+    "season": "Winter 2027",
+    "education": "Undergrad",
+    "url": "https://jobright.ai/jobs/info/6abea1338ff3fb9b3bc74c6a?utm_campaign=1048&utm_source=git",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-06"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Internships: Hardware Design for Test (DFT)",
+    "location": "Santa Clara, CA",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://jobright.ai/jobs/info/6b073a4afbcb892eea5e19cf?utm_campaign=1048&utm_source=git",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-06"
+  },
+  {
+    "company": "MKS Inc.",
+    "role": "Electrical Engineering Co-op",
+    "location": "Rochester, NY",
+    "type": "offcycle",
+    "season": "Co-op",
+    "education": "Undergrad",
+    "url": "https://jobright.ai/jobs/info/6aa1c7123272060a8e3f2184?utm_campaign=1048&utm_source=git",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-06"
   }
 ]
