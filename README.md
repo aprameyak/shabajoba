@@ -21,6 +21,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
+| Acquired Data Solutions | Test Integration Engineer Intern | Rockville, MD | Summer 2027 | <a href="https://acquiredata.bamboohr.com/careers/26/" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Ambiq | Physical Design Intern | Austin, TX | Summer 2027 | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | ↳ | Analog Engineer Intern | Austin, TX | Summer 2027 | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Amentum | Digital & Logic Design Engineer Intern | Huntsville, AL | Spring 2027 | 🔒 | Dec 9 |
@@ -28,6 +29,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Boston Dynamics | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027 | 🔒 | Dec 9 |
 | Kensington | FPGA Digital Design Engineering Intern | Toronto, ON | Summer 2027 | <a href="https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | LCRA | Transmission Engineering Intern | Austin, TX | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b187eae9ba6f7c1231d5d67?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
+| Linde | Computer/ Electrical Engineering Internship | Pittsburg, CA | Summer 2027 | <a href="https://jobright.ai/jobs/info/6ad7af62950ef68d51842b96?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Renesas Electronics | Mixed-Signal System Design Intern | Austin, TX | Summer 2027 | <a href="https://jobs.smartrecruiters.com/RenesasElectronics/744000166001572" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Tesla | Audio Electronic Design Engineer Intern | <details><summary>**2 locations**</summary>Palo Alto, CA</br>Fremont, CA</details> | Summer 2027 | <a href="https://www.tesla.com/careers/search/job/291563" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Western Digital | HDD Test Engineer Intern | San Jose, CA | Summer 2027 | <a href="https://jobs.smartrecruiters.com/WesternDigital/744000166076864" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
