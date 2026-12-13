@@ -35,7 +35,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
 
       - name: Validate listings
         run: python .github/scripts/validate_listings.py
@@ -49,3 +51,7 @@ jobs:
             git commit -m "scrape: add new listings and update seen cache"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
