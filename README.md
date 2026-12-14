@@ -524,7 +524,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Ciena | Mixed Signal Designer Co-op | Ottawa, ON | Co-op | 🔒 | Nov 11 |
 | Entrust | Electrical Engineer Co-op | Shakopee, MN | Co-op | 🔒 | Nov 11 |
 | FormFactor | Electrical Design Automation Intern, AI & EDA Automation | Remote (US) | Summer 2027 | 🔒 | Nov 11 |
-| Formlabs | Hardware Reliability Intern | Somerville, MA | Summer 2027 | <a href="https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 11 |
+| Formlabs | Hardware Reliability Intern | Somerville, MA | Summer 2027 | 🔒 | Nov 11 |
 | GE Vernova | Technical Field Advisor Intern | Remote (US) | Summer 2027 | 🔒 | Nov 11 |
 | General Dynamics Mission Systems | Systems Engineer Intern | McLeansville, NC | Summer 2027 | 🔒 | Nov 11 |
 | ↳ | ASIC/FPGA Engineer Intern | Scottsdale, AZ | Summer 2027 | 🔒 | Nov 11 |
