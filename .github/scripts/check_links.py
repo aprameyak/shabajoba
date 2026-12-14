@@ -58,16 +58,29 @@ def check_url(url):
         return False
     if skip_domain(url):
         return True
-    try:
-        resp = requests.get(
-            url,
-            timeout=REQUEST_TIMEOUT,
-            allow_redirects=True,
-            headers={'User-Agent': 'Mozilla/5.0 (compatible; link-checker/1.0)'},
-        )
-        return resp.status_code < 400
-    except Exception:
-        return False
+    last_error = None
+    for attempt in range(2):
+        try:
+            resp = requests.get(
+                url,
+                timeout=REQUEST_TIMEOUT,
+                allow_redirects=True,
+                headers={'User-Agent': 'Mozilla/5.0 (compatible; link-checker/1.0)'},
+            )
+            if resp.status_code in (403, 429) or resp.status_code >= 500:
+                return None
+            return resp.status_code < 400
+        except (requests.Timeout, requests.ConnectionError) as error:
+            last_error = error
+            if attempt == 0:
+                time.sleep(1)
+                continue
+            return None
+        except requests.TooManyRedirects:
+            return False
+        except Exception:
+            return None
+    return None if last_error else False
 
 
 def try_workday_fix(url, workday_boards, company_name):
@@ -137,15 +150,25 @@ def main():
     }
 
     changed = False
+    checked = 0
+    broken = 0
+    skipped = 0
     for entry in listings:
         url = entry.get('url', '').strip()
         if not url:
             continue
 
+        checked += 1
         is_live = check_url(url)
         time.sleep(REQUEST_DELAY)
 
+        if is_live is None:
+            skipped += 1
+            print(f'Skipping uncertain link: {entry["company"]} — {entry["role"]}')
+            continue
+
         if not is_live:
+            broken += 1
             fixed = try_workday_fix(url, workday_boards, entry.get('company', ''))
             if fixed:
                 fixed_key = url_key(fixed)
@@ -180,6 +203,7 @@ def main():
         print('Updated listings and README.')
     else:
         print('All links are live, no changes needed.')
+    print(f'Checked {checked} URLs, {broken} broken, {skipped} left unchanged after timeout or temporary errors.')
 
 
 if __name__ == '__main__':
