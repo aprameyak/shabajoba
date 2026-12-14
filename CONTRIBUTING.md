@@ -17,6 +17,14 @@ Thank you for helping keep this the best EE internship & co-op list for students
 
 ## Adding a Job Listing
 
+1. Confirm the role is in scope (electrical engineering internship or co-op in the US, Canada, or Remote US/Canada).
+2. Add the listing to `listings.json`, or submit `.github/ISSUE_TEMPLATE/add-job.yml` through the Add Job issue form.
+3. Run `python3 .github/scripts/validate_listings.py`. The Validate Listings workflow runs the same check on pull requests that change `listings.json`.
+4. Run `python3 .github/scripts/rebuild_readme.py` so the README table matches `listings.json`.
+5. Open a pull request against `main`. Issue submissions wait for the `approved` label before `.github/workflows/add-listing.yml` adds them.
+
+To track a new company board for the hourly scraper, add its ATS entry to `companies.yml` under the matching category (`greenhouse`, `lever`, `ashby`, and the other boards already listed there).
+
 ### Canonical source: `listings.json`
 
 All listings live in `listings.json`. The README table is **always rebuilt** from that file — never edit table rows in the README directly.
