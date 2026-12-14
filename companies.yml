@@ -39,6 +39,8 @@ greenhouse:
   slug: fiveringsllc
 - name: Flex Ltd
   slug: flex
+- name: Formlabs
+  slug: formlabs
 - name: Freeform
   slug: freeformfuturecorp
 - name: Hometap
@@ -47,6 +49,8 @@ greenhouse:
   slug: hpiq
 - name: Inversion Space
   slug: inversionspace
+- name: IonQ
+  slug: ionq
 - name: Hyannis Port Research
   slug: hyannisportresearch
 - name: IMC Trading
@@ -81,6 +85,8 @@ greenhouse:
   slug: nuro
 - name: Optiver
   slug: optiverprivate
+- name: PsiQuantum
+  slug: psiquantum
 - name: Pacific Fusion
   slug: pacificfusion
 - name: QuEra Computing
@@ -89,8 +95,14 @@ greenhouse:
   slug: roboforce
 - name: Rocket Lab
   slug: rocketlab
+- name: Redwood Materials
+  slug: redwoodmaterials
+- name: Relativity Space
+  slug: relativity
 - name: Rugged Robotics
   slug: ruggedrobotics
+- name: Samsara
+  slug: samsara
 - name: Samsung
   slug: samsungsemiconductor
 - name: Samsung Research America
