@@ -16,6 +16,8 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | 🇺🇸 | Requires U.S. citizenship |
 | 🔒 | Application closed |
 
+🛂 is added to the company name when `sponsorship` says the company does not offer sponsorship. 🇺🇸 is added when `citizenship` says U.S. citizenship is required. 🔒 replaces the apply button when the listing URL is empty, including after a link check finds a missing or closed application page.
+
 ## Listings
 
 <!-- TABLE_START listings -->
