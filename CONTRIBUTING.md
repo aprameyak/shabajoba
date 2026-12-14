@@ -66,7 +66,7 @@ These are derived from `sponsorship` and `citizenship` when the README is rebuil
 
 ### Marking a role as closed
 
-Set `"url": ""` in `listings.json`, then rebuild the README.
+Set `"url": ""` in `listings.json`, then rebuild the README. An empty URL is shown as 🔒. The link checker also clears a URL when the application page is missing or returns an error, and a timed-out check leaves the URL unchanged.
 
 ---
 
