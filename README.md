@@ -1112,7 +1112,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | Air Systems Design & Integration Intern | East Hartford-Etc, CT | Summer 2027 | 🔒 | Oct 5 |
 | WSP | Electrical Engineering Co-op | Philadelphia, PA | Co-op | <a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95757" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 5 |
 | Acron Aviation | Electrical Engineer Intern - Multiple Teams | Remote (US) | Summer 2027 | 🔒 | Oct 4 |
-| Antares Nuclear | Electrical Engineer Intern | Torrance, CA | Summer 2027 | <a href="https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d/application?embed=true" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 4 |
+| Antares Nuclear | Electrical Engineer Intern | Torrance, CA | Summer 2027 | 🔒 | Oct 4 |
 | Astranis | Electrical Engineer Intern | Remote (US) | Summer 2027 | <a href="https://job-boards.greenhouse.io/astranis/jobs/4704784006" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 4 |
 | Johns Hopkins Applied Physics Laboratory | Optical Engineer Intern - Imaging Systems | Laurel, MD | Summer 2027 | 🔒 | Oct 4 |
 | Moog | Test Engineer Intern | Buffalo, NY | Summer 2027 | 🔒 | Oct 4 |
