@@ -828,7 +828,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Qualcomm | Applied AI Engineering Intern - Hardware Systems | Vancouver, BC | Summer 2027 | <a href="https://qualcomm.eightfold.ai/careers/job/446721678733" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | RTX | Automation Systems Engineering Intern | Tucson, AZ | Spring 2027 | 🔒 | Oct 22 |
 | ↳ | Stage - Hiver - Ingénierie : outils d'intégrité des produits et amélioration des processus / Internship | Longueuil, QC | Winter 2027 | 🔒 | Oct 22 |
-| Skydio | Hardware Test and Reliability Intern | San Mateo, CA | Summer 2027 | <a href="https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800/application?embed=true" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
+| Skydio | Hardware Test and Reliability Intern | San Mateo, CA | Summer 2027 | 🔒 | Oct 22 |
 | Stanley Black & Decker | Design-To-Value Engineering Intern | Towson, MD | Summer 2027 | 🔒 | Oct 22 |
 | Tacit | System Electrical Engineer Intern | Remote (US) | Summer 2027 | <a href="https://jobs.ashbyhq.com/tacit/cadc8b71-ee79-4b44-951b-da7c5a0142eb/application?embed=true" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 22 |
 | ABB | R&D Intern Mebane | Mebane, NC | Summer 2027 | 🔒 | Oct 21 |
@@ -942,7 +942,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | R&D Hardware Design Engineer Intern | Santa Rosa, CA | Spring 2027 | 🔒 | Oct 14 |
 | Lumentum | Electrical Engineer Intern Co-op | Ottawa, ON | Co-op | 🔒 | Oct 14 |
 | Meta | Manufacturing Test Engineer Intern - AI | Sunnyvale, CA | Summer 2027 | 🔒 | Oct 14 |
-| ↳ | Hardware Engineer Intern - Camera & Sensing Architecture | <details><summary>**2 locations**</summary>Redmond, WA</br>Sunnyvale, CA</details> | Summer 2027 | <a href="https://www.metacareers.com/jobs/29216393121298039" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
+| ↳ | Hardware Engineer Intern - Camera & Sensing Architecture | <details><summary>**2 locations**</summary>Redmond, WA</br>Sunnyvale, CA</details> | Summer 2027 | 🔒 | Oct 14 |
 | ↳ | ASIC Engineer Intern - Design Verification - Silicon Engineering | Sunnyvale, CA | Summer 2027 | 🔒 | Oct 14 |
 | ↳ | ASIC Design Engineer Intern | Sunnyvale, CA | Summer 2027 | 🔒 | Oct 14 |
 | Nokia | Optoelectronics Test Mech Development Intern | Remote (US) | Summer 2027 | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41181" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 14 |
