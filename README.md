@@ -628,7 +628,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | Electrical Engineering Intern - FPGA | Middletown, RI | Summer 2027 | 🔒 | Nov 5 |
 | ↳ | Hardware/Electrical Engineer Intern | Scottsdale, AZ | Summer 2027 | 🔒 | Nov 5 |
 | Jabil | Low voltage switchgear Electrical Engineering Intern | <details><summary>**2 locations**</summary>St. Petersburg, FL</br>Tampa, FL</details> | Summer 2027 | 🔒 | Nov 5 |
-| Keysight Technologies | R&D DSP/FPGA Design Automation Intern | Santa Rosa, CA | Summer 2027 | <a href="https://jobs.keysight.com/jobs/55153?icims=1" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 5 |
+| Keysight Technologies | R&D DSP/FPGA Design Automation Intern | Santa Rosa, CA | Summer 2027 | 🔒 | Nov 5 |
 | KLA | Optical Systems Student Engineer | Milpitas, CA | Summer 2027 | 🔒 | Nov 5 |
 | Lightmatter | Photonics Characterization Intern | Boston, MA | Summer 2027 | <a href="https://boards.greenhouse.io/lightmatter/jobs/5473572008?gh_jid=5473572008" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 5 |
 | Logiqal | Quantum Hardware Intern | Princeton, NJ | Summer 2027 | 🔒 | Nov 5 |
@@ -1289,7 +1289,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Qorvo | Electrical Design Engineer Intern | Remote (US) | Summer 2027 | 🔒 | Sep 30 |
 | Qualcomm | Soft IP ASIC Engineer Intern | Ottawa, ON | Summer 2027 | <a href="https://qualcomm.eightfold.ai/careers/job/446721302471" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | Quantinuum | Electrical Engineering Intern | US Broomfield, CO | Summer 2027 | 🔒 | Sep 30 |
-| ↳ | Metasurface Optical Design Intern | US Broomfield, CO | Summer 2027 | <a href="https://jobs.eu.lever.co/quantinuum/ca00d719-ecda-4245-9c41-0da221dc2bb5" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
+| ↳ | Metasurface Optical Design Intern | US Broomfield, CO | Summer 2027 | 🔒 | Sep 30 |
 | ↳ | Metasurface Resonant Photonic Design Intern | US Broomfield, CO | Summer 2027 | <a href="https://jobs.eu.lever.co/quantinuum/dc2d5427-8263-400f-9ca7-501d2e17162f" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | ↳ | PIC Design Intern | US Broomfield, CO | Summer 2027 | <a href="https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 30 |
 | ↳ | Electrical Engineer Intern | Remote (US) | Summer 2027 | 🔒 | Sep 30 |
@@ -1350,7 +1350,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Bosch | Radar Sensing AI Research Intern | Pittsburgh, PA | Summer 2027 | <a href="https://jobs.smartrecruiters.com/BoschGroup/744000152219569" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | Cummins | Electronic Systems - Summer Internship Positions | Columbus, IN | Summer 2027 | <a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437302" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
 | General Dynamics Mission Systems | EE /Computer Engineer internship | Manassas, VA | Summer 2027 | 🔒 | Sep 28 |
-| ↳ | Electrical Engineering Intern (CWL) | Manassas, VA | Summer 2027 | <a href="https://careers-gdms.icims.com/jobs/75126/electrical-engineering-intern-%28cwl%29/job" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Sep 28 |
+| ↳ | Electrical Engineering Intern (CWL) | Manassas, VA | Summer 2027 | 🔒 | Sep 28 |
 | ↳ | FPGA Intern Engineer | Manassas, VA | Summer 2027 | 🔒 | Sep 28 |
 | Leidos | Power Delivery Engineering Intern | Orlando, FL | Summer 2027 | 🔒 | Sep 28 |
 | Micron Technology | Signal Integrity Intern | Boise, ID | Summer 2027 | 🔒 | Sep 28 |
