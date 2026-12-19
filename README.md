@@ -660,7 +660,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | Component Electrical Test Engineer Intern | El Segundo, CA | Summer 2027 | 🔒 | Nov 10 |
 | Schweitzer Engineering Laboratories | Hardware Engineer Intern | Pullman, WA | Summer 2027 | 🔒 | Nov 10 |
 | Altera | FPGA Design Verification Intern | Toronto, ON | Summer 2027 | 🔒 | Nov 9 |
-| CesiumAstro 🇺🇸 | Electrical Engineering Intern - Hardware | Melbourne, FL | Summer 2027 | <a href="https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 9 |
+| CesiumAstro 🇺🇸 | Electrical Engineering Intern - Hardware | Melbourne, FL | Summer 2027 | 🔒 | Nov 9 |
 | ↳ | Electrical Engineering Intern, FPGA | Remote (US) | Summer 2027 | <a href="https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 9 |
 | HPE | Electrical Hardware Engineer Intern | Sunnyvale, CA | Summer 2027 | 🔒 | Nov 9 |
 | KLA | NPI Engineering Intern | Milpitas, CA | Summer 2027 | 🔒 | Nov 9 |
@@ -1893,7 +1893,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Hyannis Port Research 🛂 | FPGA Engineer Intern | Needham, MA | Summer 2027 | <a href="https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003?utm_source=aprameyak" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 6 |
 | IMC Trading | Hardware Engineer Intern | Chicago, IL | Summer 2027 | <a href="https://job-boards.eu.greenhouse.io/imc/jobs/4823945101?utm_source=aprameyak" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 6 |
 | Jane Street | Hardware Engineer (FPGA/ASIC) Intern | New York, NY | Summer 2027 | 🔒 | Aug 6 |
-| Optiver | FPGA Engineer Intern | Chicago, IL | Summer 2027 | <a href="https://www.optiver.com/join-us/jobs/technology/chicago/fpga-engineer-intern-summer-2027-chicago/?utm_source=aprameyak" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 6 |
+| Optiver | FPGA Engineer Intern | Chicago, IL | Summer 2027 | 🔒 | Aug 6 |
 | Second Order Effects | Electrical Engineering Intern | El Segundo, CA | Summer 2027 | 🔒 | Aug 6 |
 | SpaceX 🛂 🇺🇸 | Silicon Engineer Intern/Co-op | <details><summary>**3 locations**</summary>Palo Alto, CA</br>Irvine, CA</br>Redmond, WA</details> | Summer 2027 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8621763002?utm_source=aprameyak" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Aug 6 |
 | The Mosaic Company | Electrical Engineer Intern/Co-op | Bartow, FL | Co-op | 🔒 | Aug 6 |
