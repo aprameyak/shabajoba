@@ -23,6 +23,8 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
+| Astranis Space Technologies | CAD Engineer Intern | San Francisco, CA | Spring 2027 | <a href="https://jobright.ai/jobs/info/6a7fafb7e51a1e18a241515e?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| BBA Consultants | Electrical Engineering Co-op | Concord, ON | Co-op | <a href="https://jobright.ai/jobs/info/6b27fd528adab3bec56110bf?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | CMTA, Inc. | Electrical Engineer Intern/Co-op | Columbus, OH | Co-op | <a href="https://jobright.ai/jobs/info/6a7c689b77d5f033c4b8e273?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Enervexa PowerLabs | Electrical Engineering Intern | Milpitas, CA | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b26e2bbb389ac6326ac63ee?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Jacobs | Electrical Engineering Intern (Energy/Power) | Fort Worth, TX | Summer 2027 | <a href="https://jobright.ai/jobs/info/6af4385142ec235b83f1364e?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
