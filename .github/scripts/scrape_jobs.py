@@ -1543,6 +1543,8 @@ def scrape_icims(company, host, seen, keywords=None):
                 time.sleep(0.15)
             except Exception as e:
                 print(f'iCIMS error [{company}] "{keyword}" p{page}: {e}')
+                if isinstance(e, requests.ConnectionError):
+                    return jobs
                 break
     return jobs
 
