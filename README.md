@@ -200,7 +200,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 | <a href="https://synopsys.avature.net/careers/JobDetail/20084" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Terranova | Mechanical/Test Engineering Intern | Berkeley, CA | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b1d83e549b4975ff6be0df1?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 12 |
 | Amazon | Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo | Redmond, WA | Summer 2027 | <a href="https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
-| CesiumAstro |  | Westminster, CO | Summer 2027 | <a href="https://jobright.ai/jobs/info/6aa9e278eff87f571fc9c4a6?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
+| CesiumAstro | Electrical Engineering Internship, Hardware | Westminster, CO | Summer 2027 | <a href="https://jobright.ai/jobs/info/6aa9e278eff87f571fc9c4a6?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Draper | Electrical Engineering Co-Op | Cambridge, MA | Spring 2027 | 🔒 | Dec 11 |
 | ↳ | Electro-Mechanical Instrument Co-op | Cambridge, MA | Spring 2027 | 🔒 | Dec 11 |
 | Elk Valley Resources | May Electrical Engineering Co-op | Sparwood, BC | Co-op | <a href="https://jobright.ai/jobs/info/6b1b167d4bab701e690cb7c5?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
@@ -595,7 +595,6 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Cummins | EATON - Electronic Systems Internship (ECJV) | Galesburg, MI | Summer 2027 | 🔒 | Nov 18 |
 | Matic | Electrical Design Engineer Intern | Menlo Park, CA | Summer 2027 | <a href="https://jobs.ashbyhq.com/MaticRobots/2f93fe19-0d71-4972-98da-8baf9d4ab05e/application?embed=true" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | Microchip Technology | Engineering Intern - ASIC Verification | San Jose, CA | Summer 2027 | <a href="https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---3870-N-First-St/Intern---Engineering--ASIC-Verification-_R4910-26" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
-| SpaceX 🇺🇸 | Lead Physical Security Hardware Specialist (East Coast & International) | Cape Canaveral, FL | Summer 2027 | 🔒 | Nov 18 |
 | Texas Instruments | Systems Engineering Intern - Power | Dallas, TX | Summer 2027 | <a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016343" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 18 |
 | 3M | Werkstudent (m/w/*) Prototyping & Lab Automation - Forschung & Entwicklung | Remote (US) | Summer 2027 | 🔒 | Nov 17 |
 | Amazon | ASIC Design Verification Engineer Intern | Remote (US) | Summer 2027 | 🔒 | Nov 17 |
@@ -1135,7 +1134,6 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | Jabil | Metrology & Quality Technician - Internship / Co-op | Clinton, MA | Co-op | 🔒 | Oct 9 |
 | Meta | ASIC Engineer Intern - Architecture | <details><summary>**2 locations**</summary>Austin, TX</br>Sunnyvale, CA</details> | Summer 2027 | <a href="https://www.metacareers.com/jobs/1096213456288397" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 9 |
 | Micron Technology | Fab Equipment Maintenance Technician Intern | Manassas, VA | Summer 2027 | 🔒 | Oct 9 |
-| Northrop Grumman | Internal Only: Sr Principal Integration and Test Engineer (26-454) | Colorado Springs, CO | Summer 2027 | 🔒 | Oct 9 |
 | SharkNinja | Electrical Engineering Co-op | Needham, MA | Spring 2027 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718702006" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 9 |
 | Sierra Nevada Corporation | Test Engineer 1 Intern | Lone Tree, CO | Summer 2027 | 🔒 | Oct 9 |
 | Symbotic | Co-Op- System Engineer | USA Palestine, TX | Co-op | 🔒 | Oct 9 |

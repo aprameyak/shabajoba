@@ -789,6 +789,8 @@ def listing_exists(listings, url, company, role):
 def add_listing(listings, entry):
     entry['company'] = COMPANY_ALIASES.get(entry['company'], entry['company'])
     new_url = (entry.get('url') or '').strip()
+    if not entry['role'].strip():
+        return False
     for existing in listings:
         same_role = (
             existing['company'].lower() == entry['company'].lower()
