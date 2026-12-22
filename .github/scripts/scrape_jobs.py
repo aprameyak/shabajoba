@@ -99,7 +99,7 @@ EXCLUDE_TITLE_KEYWORDS = [
 
 
 INTERNSHIP_KEYWORDS = [
-    'intern', 'internship', 'co-op', 'coop', 'co op',
+    'co-op', 'coop', 'co op',
     'student', 'pathways', 'coöop',
 ]
 
@@ -660,7 +660,7 @@ def is_ee_hardware_category_title(title):
 
 def is_internship(title):
     t = title.lower()
-    if any(kw in t for kw in INTERNSHIP_KEYWORDS):
+    if re.search(r'\bintern(?:ship)?s?(?![a-z])', t) or any(kw in t for kw in INTERNSHIP_KEYWORDS):
         return True
     if any(x in t for x in ('entry level', 'entry-level', 'new grad', 'new graduate')):
         return False
