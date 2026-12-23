@@ -896,7 +896,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 | ↳ | Electrical Engineer Intern - Hardware | Remote (US) | Summer 2027 | <a href="https://job-boards.greenhouse.io/hpiq/jobs/6116396004" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 27 |
 | Marvell Technology | Design Verification- Intern | Petah Tikva, IL | Summer 2027 | 🔒 | Oct 27 |
 | Mayo Clinic | Graduate Engineer Intern - Electronics | Rochester, MN | Summer 2027 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394029" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 27 |
-| Meta | Battery Engineering Intern | Sunnyvale, CA | Summer 2027 | <a href="https://www.metacareers.com/jobs/938682979075854" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 27 |
+| Meta | Battery Engineering Intern | Sunnyvale, CA | Summer 2027 | 🔒 | Oct 27 |
 | Micron Technology | Product Test Development Engineer Intern | Boise, ID | Summer 2027 | 🔒 | Oct 27 |
 | Nokia | Optical Test Coop/Intern | Remote (Canada) | Co-op | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40113" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 27 |
 | Northrop Grumman | Modeling Simulation and Analysis Engineering Intern- Roy UT | Roy, UT | Summer 2027 | 🔒 | Oct 27 |
