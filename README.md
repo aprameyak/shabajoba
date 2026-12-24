@@ -23,7 +23,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
-| Amazon | ASIC Engineer Intern, Summer 2027 | Sunnyvale, CA | Summer 2027 | <a href="https://www.amazon.jobs/en/jobs/10576619" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Amazon | ASIC Engineer Intern | Sunnyvale, CA | Summer 2027 | <a href="https://www.amazon.jobs/en/jobs/10576619" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Barry-Wehmiller | Electrical Engineering Intern | Green Bay, WI | Summer 2027 | <a href="https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Electrical-Engineering-Intern_R023449?utm_source=zapply" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | CACI | Optical Coating Engineering Intern | Danbury, CT | Summer 2027 | <a href="https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optical-Coating-Engineering-Intern---Summer-2027_336512?utm_source=zapply" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | CACI International Inc | Optical Coating Engineering Intern | Danbury, CT | Summer 2027 | <a href="https://jobright.ai/jobs/info/6b2c343f8933287d373389af?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
