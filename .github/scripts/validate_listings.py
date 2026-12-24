@@ -133,6 +133,8 @@ def validate_entry(entry):
             violations.append('country name in location field')
 
     # URL issues
+    if url and not url.startswith(('http://', 'https://')):
+        violations.append(f'url must start with http:// or https:// or be empty: {url!r}')
     if url:
         if INTERNAL_API_URL.search(url):
             violations.append('internal API URL')
