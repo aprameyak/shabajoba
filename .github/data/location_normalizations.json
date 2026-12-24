@@ -16,5 +16,6 @@
   "6105 Tennyson Pkwy, Suite 300, Plano TX 75024": "Plano, TX",
   "Los Angeles, CA (On-site)": "Los Angeles, CA",
   "Blumenau, SC, Brazil": "",
-  "Northern California, United States": "Remote (US)"
+  "Northern California, United States": "Remote (US)",
+  "California, United States": "Remote (US|Canada)"
 }
