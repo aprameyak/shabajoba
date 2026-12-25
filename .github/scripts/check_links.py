@@ -75,6 +75,7 @@ def check_url(url):
             if attempt == 0:
                 time.sleep(1)
                 continue
+            print(f'  timeout or connection error: {url}: {error}')
             return None
         except requests.TooManyRedirects:
             return False
