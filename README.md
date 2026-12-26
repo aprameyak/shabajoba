@@ -23,6 +23,7 @@ A list of electrical and computer engineering internships and co-ops for 2027 in
 <!-- TABLE_START listings -->
 | Company | Role | Location | Season | Apply | Date Added |
 | ------- | ---- | -------- | ------ | ----- | ---------- |
+| Progress Rail, A Caterpillar Company | Electrical Applications Engineering Intern | LaGrange, IL | Summer 2027 | <a href="https://jobright.ai/jobs/info/6ae511d4fb2cd420ace5c832?utm_campaign=1048&utm_source=git" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ASML | Production Engineer Intern | Remote (US) | Summer 2027 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Chandler CS DUV / EUV Intern | Remote (US) | Summer 2027 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Astera Labs | Product Applications Engineer Intern (Custom Silicon) | San Jose, CA | Summer 2027 | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
