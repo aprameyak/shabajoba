@@ -67,6 +67,8 @@ def check_url(url):
                 allow_redirects=True,
                 headers={'User-Agent': 'Mozilla/5.0 (compatible; link-checker/1.0)'},
             )
+            if resp.status_code >= 400:
+                print(f'  HTTP {resp.status_code}: {url}')
             if resp.status_code in (403, 429) or resp.status_code >= 500:
                 return None
             return resp.status_code < 400
@@ -78,8 +80,10 @@ def check_url(url):
             print(f'  timeout or connection error: {url}: {error}')
             return None
         except requests.TooManyRedirects:
+            print(f'  too many redirects: {url}')
             return False
-        except Exception:
+        except Exception as error:
+            print(f'  could not check {url!r}: {error}')
             return None
     return None if last_error else False
 
