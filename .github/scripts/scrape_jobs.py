@@ -1551,6 +1551,18 @@ def scrape_icims(company, host, seen, keywords=None):
     return jobs
 
 
+def get_feed(url, attempts=4):
+    for attempt in range(1, attempts + 1):
+        try:
+            resp = requests.get(url, timeout=60)
+            if resp.status_code < 500 or attempt == attempts:
+                return resp
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == attempts:
+                raise
+        time.sleep(5 * attempt)
+
+
 SIMPLIFY_SCHEMA_FEEDS = [
     (
         'simplify',
@@ -1576,7 +1588,7 @@ def scrape_simplify(seen):
 def _scrape_simplify_feed(source, url, seen):
     jobs = []
     try:
-        resp = requests.get(url, timeout=60)
+        resp = get_feed(url)
         resp.raise_for_status()
         data = resp.json()
     except Exception as e:
@@ -1650,7 +1662,7 @@ def scrape_competitor_lists(seen):
     seen_urls = set()
     for source, feed_url in COMPETITOR_LIST_FEEDS:
         try:
-            resp = requests.get(feed_url, timeout=60)
+            resp = get_feed(feed_url)
             resp.raise_for_status()
             text = resp.text
         except Exception as e:
