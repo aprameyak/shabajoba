@@ -21,6 +21,10 @@ class UrlTest(unittest.TestCase):
         for url in ('example.com/job', 'javascript:alert(1)', 'ftp://example.com'):
             self.assertEqual(len(violations(url)), 1, url)
 
+    def test_malformed_http_urls_fail(self):
+        for url in ('http://', 'https:///job', 'https://example.com:99999/job', 'https://[bad/job'):
+            self.assertEqual(len(violations(url)), 1, url)
+
 
 if __name__ == '__main__':
     unittest.main()

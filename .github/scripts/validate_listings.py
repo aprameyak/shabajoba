@@ -8,6 +8,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 LISTINGS_FILE = Path('listings.json')
 
@@ -133,8 +134,16 @@ def validate_entry(entry):
             violations.append('country name in location field')
 
     # URL issues
-    if url and not url.startswith(('http://', 'https://')):
-        violations.append(f'url must start with http:// or https:// or be empty: {url!r}')
+    if url:
+        try:
+            parsed_url = urlsplit(url)
+            valid_url = parsed_url.scheme in {'http', 'https'} and bool(parsed_url.hostname)
+            if parsed_url.port is not None and not 1 <= parsed_url.port <= 65535:
+                valid_url = False
+        except ValueError:
+            valid_url = False
+        if not valid_url:
+            violations.append(f'url must be a valid http:// or https:// URL, or be empty: {url!r}')
     if url:
         if INTERNAL_API_URL.search(url):
             violations.append('internal API URL')
