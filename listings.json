@@ -26518,5 +26518,65 @@
     "sponsorship": "Unknown",
     "citizenship": "Unknown",
     "date_added": "2026-12-28"
+  },
+  {
+    "company": "Infineon Technologies",
+    "role": "Analog Design Intern",
+    "location": "Austin, TX",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad; Masters",
+    "url": "https://infineon.eightfold.ai/careers/job/563808972303150",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-29"
+  },
+  {
+    "company": "Murata Americas",
+    "role": "Analog Design Intern",
+    "location": "San Diego, CA",
+    "type": "offcycle",
+    "season": "Spring 2027",
+    "education": "Undergrad; Masters; PhD",
+    "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-29"
+  },
+  {
+    "company": "Murata Americas",
+    "role": "Radio Frequency Integrated Circuit Design Validation and Characterization Intern",
+    "location": "Arlington Heights, IL",
+    "type": "offcycle",
+    "season": "Spring 2027",
+    "education": "Undergrad; Masters",
+    "url": "https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-29"
+  },
+  {
+    "company": "Murata Americas",
+    "role": "Analog Mixed-Signal ASIC Automation/Characterization Intern",
+    "location": "Austin, TX",
+    "type": "offcycle",
+    "season": "Spring 2027",
+    "education": "Undergrad; Masters",
+    "url": "https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-29"
+  },
+  {
+    "company": "BAE Systems",
+    "role": "Optical Engineering Intern,",
+    "location": "Boulder, CO",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://jobright.ai/jobs/info/6b0e091e2899ca384738c947?utm_campaign=1048&utm_source=git",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-29"
   }
 ]
