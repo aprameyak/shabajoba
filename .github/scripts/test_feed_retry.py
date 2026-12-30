@@ -25,5 +25,16 @@ class GetFeedTests(unittest.TestCase):
         self.assertEqual(self.run_get(down, down, down, down), (down, 4))
 
 
+class JobrightHealthTests(unittest.TestCase):
+    @mock.patch.object(scrape_jobs, 'get_feed')
+    def test_seen_openings_count_once_without_being_added_again(self, feed):
+        row = '| Acme | [Electrical Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/abc) | Austin, TX |'
+        feed.return_value.text = row + '\n' + row
+        with mock.patch('builtins.print') as log:
+            job, = scrape_jobs.scrape_jobright(set())
+            self.assertEqual(scrape_jobs.scrape_jobright({job['key']}), [])
+            log.assert_called_with('jobright: 1 EE candidates')
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -1737,14 +1737,14 @@ def scrape_jobright(seen):
     jobs = []
     for source, feed_url in JOBRIGHT_FEEDS:
         try:
-            resp = requests.get(feed_url, timeout=60)
+            resp = get_feed(feed_url)
             resp.raise_for_status()
             text = resp.text
         except Exception as e:
             print(f'{source} error: {e}')
             continue
         company = ''
-        found = 0
+        found = set()
         for line in text.splitlines():
             if not line.startswith('|'):
                 continue
@@ -1772,6 +1772,9 @@ def scrape_jobright(seen):
                 continue
             norm = normalize_url(apply_url)
             key = f'{source}:{norm}'
+            if key in found:
+                continue
+            found.add(key)
             if key in seen:
                 continue
             jobs.append({
@@ -1781,8 +1784,7 @@ def scrape_jobright(seen):
                 'location': location,
                 'url': apply_url,
             })
-            found += 1
-        print(f'{source}: {found} EE candidates')
+        print(f'{source}: {len(found)} EE candidates')
     return jobs
 
 
