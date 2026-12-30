@@ -18,3 +18,12 @@ test-results/
 
 # Logs
 *.log
+
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
