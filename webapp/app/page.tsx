@@ -1,6 +1,6 @@
+import { SITE_URL } from '@/lib/site';
 import { getAllListingsData } from '@/lib/listings';
 import JobsClient from '@/components/JobsClient';
-
 
 export default function Home() {
   const data = getAllListingsData();
@@ -13,7 +13,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebSite",
             name: "Shabajoba",
-            url: "https://shabajoba.aprameyakannan.com/",
+            url: SITE_URL,
             description:
               "Find electrical engineering internships and co-ops in the United States and Canada.",
           }),
